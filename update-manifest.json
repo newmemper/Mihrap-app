@@ -1,0 +1,8 @@
+{
+  "versionCode": 9,
+  "versionName": "1.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/newmemper/Mihrap-app/main/mihrab.apk",
+  "changelog": "إصلاح تثبيت التحديث (اتباع روابط GitHub + التحقق من ملف APK) ومؤقت النوم الأصلي",
+  "mandatory": false,
+  "releasedAt": "2026-12-30"
+}
