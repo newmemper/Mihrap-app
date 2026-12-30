@@ -1,8 +1,0 @@
-{
-  "versionCode": 8,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/newmemper/Mihrap-app/raw/main/mihrab.apk",
-  "changelog": "إصلاح مؤقت النوم: يعمل الآن داخل خدمة التشغيل الأصلية حتى والشاشة مطفية أو التطبيق في الخلفية، مع عدّاد حقيقي ووقف كامل للصوت والإشعار عند انتهاء المدة أو نهاية السورة",
-  "mandatory": false,
-  "releasedAt": "2026-12-28"
-}
